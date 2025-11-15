@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - FoodRest</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="index.html">FoodRest</a>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="menu.html" class="nav-link">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link active">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="reviews.html" class="nav-link">Reviews</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a href="cart.html" class="nav-link cart-icon">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count">0</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <button id="auth-btn" class="auth-btn">Login</button>
+          </li>
+        </ul>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- About Header -->
+    <section class="about-header">
+      <div class="container">
+        <h1>Our Story</h1>
+        <p>Discover our passion for delicious food and hospitality</p>
+      </div>
+    </section>
+
+    <!-- Company Story Section -->
+    <section
+      class="about-content fade-in"
+      style="padding: 4rem 0; background-color: var(--light-bg)"
+    >
+      <div class="container">
+        <div class="about-text fade-in-delay-1">
+          <h2>Our Story</h2>
+          <p>
+            Founded in 2023, FoodRest began with a simple mission: to bring
+            delicious, high-quality meals to our community. Our journey started
+            in a small kitchen where our founder, passionate about culinary
+            arts, began experimenting with unique flavor combinations that would
+            later become our signature dishes.
+          </p>
+
+          <p>
+            Today, we continue to serve our community with the same passion and
+            dedication, using only the finest ingredients and time-honored
+            cooking techniques. Every dish that leaves our kitchen is a
+            testament to our commitment to quality and taste.
+          </p>
+
+          <h2>Our Mission</h2>
+          <p>
+            At FoodRest, we believe that great food brings people together. Our
+            mission is to create memorable dining experiences through
+            exceptional cuisine, outstanding service, and a welcoming
+            atmosphere. We strive to source our ingredients locally whenever
+            possible, supporting our community and ensuring the freshest flavors
+            in every dish.
+          </p>
+
+          <h2>Why Choose Us</h2>
+          <ul>
+            <li>Fresh, locally-sourced ingredients</li>
+            <li>Experienced and passionate chefs</li>
+            <li>Quick and reliable delivery service</li>
+            <li>Wide variety of delicious options</li>
+            <li>Exceptional customer service</li>
+          </ul>
+        </div>
+        <div class="about-image fade-in-delay-2">
+          <img
+            src="images/restaurant1.jpg"
+            alt="FoodRest Restaurant"
+            style="
+              width: 100%;
+              border-radius: var(--border-radius);
+              box-shadow: var(--box-shadow);
+            "
+          />
+          <img
+            src="images/restaurant2.jpg"
+            alt="FoodRest Restaurant"
+            style="
+              width: 100%;
+              border-radius: var(--border-radius);
+              box-shadow: var(--box-shadow);
+            "
+          />
+          <img
+            src="images/restaurant3.jpg"
+            alt="FoodRest Restaurant"
+            style="
+              width: 100%;
+              border-radius: var(--border-radius);
+              box-shadow: var(--box-shadow);
+            "
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section
+      class="features fade-in"
+      style="padding: 4rem 0; background-color: var(--dark-bg)"
+    >
+      <div class="container">
+        <h2 class="section-title zoom-in">Our Team</h2>
+        <div class="features-grid">
+          <div class="feature-card fade-in-delay-1">
+            <div class="feature-icon">
+              <i class="fas fa-utensils"></i>
+            </div>
+            <h3>Expert Chefs</h3>
+            <p>
+              Our team of experienced chefs crafts each dish with precision and
+              care
+            </p>
+          </div>
+          <div class="feature-card fade-in-delay-2">
+            <div class="feature-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3>Award Winning</h3>
+            <p>Recognized for excellence in quality and taste</p>
+          </div>
+          <div class="feature-card fade-in-delay-3">
+            <div class="feature-icon">
+              <i class="fas fa-hand-holding-heart"></i>
+            </div>
+            <h3>Customer Focus</h3>
+            <p>Committed to providing exceptional service to every customer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restaurant Slider Section -->
+    <section style="padding: 4rem 0; background-color: var(--darker-bg)">
+      <div class="container">
+        <h2 class="section-title zoom-in">Our Restaurant</h2>
+        <div class="slider-container">
+          <div class="slider">
+            <div class="slide">
+              <img
+                src="images/restaurant-interior1.jpg"
+                alt="Restaurant Interior"
+              />
+              <div class="slide-content">
+                <h3 class="slide-title">Cozy Dining Atmosphere</h3>
+                <p class="slide-description">
+                  Warm and inviting ambiance perfect for any occasion
+                </p>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="images/restaurant-kitchen.jpg"
+                alt="Restaurant Kitchen"
+              />
+              <div class="slide-content">
+                <h3 class="slide-title">Open Kitchen Experience</h3>
+                <p class="slide-description">
+                  Watch our master chefs prepare your meal
+                </p>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="images/restaurant-outdoor.jpg" alt="Outdoor Seating" />
+              <div class="slide-content">
+                <h3 class="slide-title">Outdoor Dining</h3>
+                <p class="slide-description">
+                  Beautiful outdoor seating with lovely views
+                </p>
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn prev">‹</button>
+          <button class="slider-btn next">›</button>
+          <div class="slider-indicators">
+            <span class="slider-indicator active" data-slide="0"></span>
+            <span class="slider-indicator" data-slide="1"></span>
+            <span class="slider-indicator" data-slide="2"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section
+      class="stats fade-in"
+      style="padding: 4rem 0; background-color: var(--darker-bg)"
+    >
+      <div class="container">
+        <h2 class="section-title zoom-in">Our Core Values</h2>
+        <div class="stats-grid">
+          <div class="stat-item fade-in-delay-1">
+            <h3><i class="fas fa-seedling"></i> Quality</h3>
+            <p>Using only the finest and freshest ingredients</p>
+          </div>
+          <div class="stat-item fade-in-delay-2">
+            <h3><i class="fas fa-users"></i> Community</h3>
+            <p>Supporting local suppliers and businesses</p>
+          </div>
+          <div class="stat-item fade-in-delay-3">
+            <h3><i class="fas fa-bolt"></i> Speed</h3>
+            <p>Fast and efficient service without compromising taste</p>
+          </div>
+          <div class="stat-item fade-in-delay-1">
+            <h3><i class="fas fa-smile"></i> Happiness</h3>
+            <p>Creating joyful dining experiences for everyone</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section
+      class="stats fade-in"
+      style="
+        padding: 3rem 0;
+        background-color: var(--primary-dark);
+        margin-top: 2rem;
+      "
+    >
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item fade-in-delay-1">
+            <h3>20+</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat-item fade-in-delay-2">
+            <h3>5000+</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat-item fade-in-delay-3">
+            <h3>10+</h3>
+            <p>Expert Chefs</p>
+          </div>
+          <div class="stat-item fade-in-delay-1">
+            <h3>50+</h3>
+            <p>Menu Items</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Restaurant Section -->
+    <section
+      class="cta"
+      style="
+        margin: 3rem 0;
+        background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+          url('images/restaurant-bg.jpg') center/cover;
+      "
+    >
+      <div class="container">
+        <div class="cta-content">
+          <h2>Visit Our Restaurant</h2>
+          <p>Experience our delicious food and warm hospitality in person</p>
+          <a href="contact.html" class="btn btn-primary slide-up">Visit Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Slider -->
+    <section
+      class="reviews-preview"
+      style="padding: 4rem 0; background-color: var(--light-bg)"
+    >
+      <div class="container">
+        <h2 class="section-title zoom-in">Customer Stories</h2>
+        <div class="testimonials-slider">
+          <div class="testimonial-slide active">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "The atmosphere and food were absolutely amazing! Best dining
+              experience I've had in years."
+            </p>
+            <h4 class="testimonial-author">- Sarah Johnson</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>FoodRest</h3>
+            <p>Premium restaurant serving delicious food since 2023.</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Contact Us</h4>
+            <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City</p>
+            <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+            <p><i class="fas fa-envelope"></i> info@foodrest.com</p>
+            <p><i class="fas fa-clock"></i> Mon-Sun: 10am - 11pm</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Newsletter</h4>
+            <p>Subscribe to get special offers and updates</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-legal">
+            <p>&copy; 2023 FoodRest. All rights reserved.</p>
+            <div class="footer-links">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      // Slider functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const slider = document.querySelector(".slider");
+        const slides = document.querySelectorAll(".slide");
+        const prevBtn = document.querySelector(".slider-btn.prev");
+        const nextBtn = document.querySelector(".slider-btn.next");
+        const indicators = document.querySelectorAll(".slider-indicator");
+
+        let currentIndex = 0;
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+          slider.style.transform = `translateX(-${index * 100}%)`;
+
+          // Update active indicator
+          indicators.forEach((indicator, i) => {
+            indicator.classList.toggle("active", i === index);
+          });
+
+          currentIndex = index;
+        }
+
+        // Next button click
+        nextBtn.addEventListener("click", () => {
+          currentIndex = (currentIndex + 1) % totalSlides;
+          showSlide(currentIndex);
+        });
+
+        // Previous button click
+        prevBtn.addEventListener("click", () => {
+          currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+          showSlide(currentIndex);
+        });
+
+        // Indicator click
+        indicators.forEach((indicator, index) => {
+          indicator.addEventListener("click", () => {
+            showSlide(index);
+          });
+        });
+
+        // Auto slide
+        setInterval(() => {
+          currentIndex = (currentIndex + 1) % totalSlides;
+          showSlide(currentIndex);
+        }, 5000);
+
+        // Fade-in animations when elements are in viewport
+        const fadeElements = document.querySelectorAll(
+          ".fade-in, .zoom-in, .slide-up, .fade-in-delay-1, .fade-in-delay-2, .fade-in-delay-3"
+        );
+
+        const observerOptions = {
+          threshold: 0.1,
+          rootMargin: "0px 0px -50px 0px",
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("appear");
+            }
+          });
+        }, observerOptions);
+
+        fadeElements.forEach((element) => {
+          observer.observe(element);
+        });
+      });
+    </script>
+  </body>
+</html>
